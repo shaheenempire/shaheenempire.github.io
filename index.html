@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaheen Empire | Shaheen Memory — 100% Offline Notes App</title>
+  <meta name="description" content="Shaheen Memory by Shaheen Empire — 100% offline notes, tags, pinned items, and fast local search on Google Play Store." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://shaheenempire.github.io/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Shaheen Memory — Shaheen Empire" />
+  <meta property="og:description" content="Fast offline notes, links, and tags with zero login. Available on Google Play Store." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shaheenempire.github.io/" />
+
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Shaheen Memory",
+    "operatingSystem": "Android",
+    "applicationCategory": "ProductivityApplication",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Shaheen Empire",
+      "url": "https://shaheenempire.github.io/"
+    },
+    "installUrl": "https://play.google.com/store/apps/details?id=com.shaheenempire.memory"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #07090d;
+      --card: #101622;
+      --border: rgba(56, 189, 248, 0.22);
+      --text: #f3f6fb;
+      --muted: #9fb0c7;
+      --accent: #10b981;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Nastaliq Urdu", sans-serif;
+      background: radial-gradient(circle at top, #0f1c2e 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px 64px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .nav {
+      display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center;
+      padding: 14px 18px; border: 1px solid var(--border); border-radius: 16px;
+      background: rgba(16, 22, 34, 0.85); backdrop-filter: blur(10px); margin-bottom: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.05rem; }
+    .badge {
+      font-size: 0.78rem; padding: 3px 10px; border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.92rem; }
+    .links a { color: var(--muted); text-decoration: none; }
+    .links a:hover { color: var(--accent-2); }
+
+    .hero {
+      border: 1px solid var(--border); border-radius: 24px; padding: 32px 24px;
+      background: linear-gradient(145deg, rgba(16, 22, 34, 0.96), rgba(9, 14, 24, 0.96));
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+      margin-bottom: 28px;
+    }
+    .kicker { color: var(--gold); font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.25; margin-bottom: 14px; }
+    .lead { color: var(--muted); font-size: 1.05rem; max-width: 68ch; margin-bottom: 22px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px;
+      border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 0.98rem;
+    }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), #059669); color: #04130d; }
+    .btn-ghost { border: 1px solid var(--border); color: var(--text); background: rgba(255,255,255,0.03); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .card {
+      border: 1px solid var(--border); border-radius: 18px; padding: 20px;
+      background: var(--card);
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; color: var(--accent-2); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    .section {
+      border: 1px solid var(--border); border-radius: 20px; padding: 24px;
+      background: var(--card); margin-bottom: 22px;
+    }
+    .section h2 { font-size: 1.35rem; margin-bottom: 10px; }
+    .section p, .section li { color: var(--muted); font-size: 0.96rem; }
+    .section ul { padding-right: 20px; margin-top: 8px; }
+    .pkg {
+      display: inline-block; margin-top: 12px; padding: 6px 12px; border-radius: 8px;
+      background: #080c14; border: 1px solid rgba(255,255,255,0.1); color: #cbd5e1;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; direction: ltr;
+    }
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.88rem; margin-top: 28px;
+    }
+    footer a { color: var(--accent-2); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <div class="brand">
+        <span>🦅 Shaheen Empire</span>
+        <span class="badge">Official Hub</span>
+      </div>
+      <div class="links">
+        <a href="#features">فیچرز</a>
+        <a href="#install">انسٹالیشن</a>
+        <a href="#privacy">پرائیویسی</a>
+        <a href="#contact">رابطہ</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="kicker">SHAHEEN MEMORY • NOW ON GOOGLE PLAY</div>
+      <h1>تیز، محفوظ اور 100% آف لائن نوٹس ایپ</h1>
+      <p class="lead">
+        <strong>Shaheen Memory</strong> آپ کے روزمرہ کے نوٹس، لنکس، ٹیگز اور پن آئٹمز کو بغیر غیر ضروری کلاؤڈ انحصار کے منظم رکھتی ہے۔
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.shaheenempire.memory" target="_blank" rel="noopener">
+          Google Play پر ڈاؤن لوڈ کریں
+        </a>
+        <a class="btn btn-ghost" href="/app-ads.txt" target="_blank" rel="noopener">
+          app-ads.txt چیک کریں
+        </a>
+      </div>
+      <div class="pkg">Package: com.shaheenempire.memory</div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>⚡ فوری سرچ اور ٹیگز</h3>
+        <p>اہم یادداشتوں اور لنکس کو ٹیگز کے ذریعے سیکنڈز میں تلاش کریں۔</p>
+      </div>
+      <div class="card">
+        <h3>📌 پن اور آرگنائزیشن</h3>
+        <p>ضروری نوٹس کو اوپر پن کریں اور ڈارک فرینڈلی انٹرفیس میں صاف رکھیں۔</p>
+      </div>
+      <div class="card">
+        <h3>🔒 آف لائن فوکس</h3>
+        <p>بغیر پیچیدہ اکاؤنٹ فلو کے مقامی ڈیوائس پر تیز کارکردگی۔</p>
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <h2>انسٹال کرنے کا طریقہ</h2>
+      <ul>
+        <li>اوپر دیے گئے <strong>Google Play</strong> بٹن پر کلک کریں یا Play Store میں <strong>Shaheen Memory</strong> سرچ کریں۔</li>
+        <li><strong>Shaheen Empire</strong> والی آفیشل لسٹنگ منتخب کریں اور <strong>Install</strong> دبائیں۔</li>
+        <li>ایپ کھلنے کے بعد اپنا پہلا نوٹ یا لنک محفوظ کریں۔</li>
+      </ul>
+    </section>
+
+    <section id="privacy" class="section">
+      <h2>پرائیویسی اور اشتہارات</h2>
+      <p>
+        ایپ کے اندر نوٹس بنیادی طور پر یوزر کے استعمال کے لیے رکھے جاتے ہیں۔ اعلانات کی شفافیت کے لیے ڈویلپر ویب سائٹ کے روٹ پر <code>/app-ads.txt</code> فائل موجود ہے۔
+      </p>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>رابطہ اور سپورٹ</h2>
+      <p>
+        فیڈبیک، بگ رپورٹ یا کاروباری رابطے کے لیے ای میل کریں:
+        <a href="mailto:shaheenempire137@gmail.com" style="color:#38bdf8;">shaheenempire137@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Shaheen Empire • <a href="https://shaheenempire.github.io/">shaheenempire.github.io</a>
+    </footer>
+  </div>
+</body>
+</html>
